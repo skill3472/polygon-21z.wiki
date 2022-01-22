@@ -1,4 +1,4 @@
-### Setting: 
+### Setting
 
 Na wyspę zamieszkaną przez gobliny przybywają ludzie. Wykradają oni trzy z czterech kamieni żywiołów, które zapewniały dobrobyt i stabilność na wyspie. 
 
@@ -6,13 +6,13 @@ Główny bohater dostaje od Wodza-Szamana goblinów amulet, który po włożeniu
 
 ***
 
-### Gatunek: 
+### Gatunek
 
 Logiczno - zręcznościowa platformówka 2D
 
 *** 
 
-### Mechaniki: 
+### Mechaniki
 * Gra składa się z poziomów, które gracz musi przejść, by progressować. 
 * Gracz przegrywa gdy umrze np. Wpadnie w kolce, zostanie zabity przez przeciwnika 
 * Każdy poziom składa się z elementów żywiołów oraz z elementów neutralnych 
